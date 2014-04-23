@@ -28,3 +28,4 @@
 <a name="lectures">
 # Collections of Lectures
 1. Richard Fitzpatrick has many lecture notes assembled on his [page](http://farside.ph.utexas.edu/teaching.html)
+2. Roger D. Blandford and Kip Thorne's "Applications of Classical Physics" [CalTech Phy136](http://www.pma.caltech.edu/Courses/ph136/yr2012/)
