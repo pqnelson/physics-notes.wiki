@@ -3,6 +3,7 @@
 1. [Classical & Analytical Mechanics](#classical-and-analytical-mechanics)
 2. [Gauge Systems](#gauge-systems)
 3. [Mathematics](#mathematics)
+4. [Collections of Lectures](#lectures)
 
 <a name="classical-and-analytical-mechanics" />
 # Classical & Analytical Mechanics
@@ -23,3 +24,7 @@
 # Mathematics
 1. Duokui Yan, Rongchang Liu, Geng-zhe Chang, "A type of multiple integral with loggamma function". [arXiv:1404.5143](http://arxiv.org/abs/1404.5143)
 2. Tanya Khovanova, "Clifford Algebras and Graphs". [arXiv:0810.3322](http://arxiv.org/abs/0810.3322)
+
+<a name="lectures">
+# Collections of Lectures
+1. Richard Fitzpatrick has many lecture notes assembled on his [page](http://farside.ph.utexas.edu/teaching.html)
