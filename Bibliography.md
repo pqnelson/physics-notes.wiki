@@ -2,8 +2,11 @@
 
 1. [Classical & Analytical Mechanics](#classical-and-analytical-mechanics)
 2. [Gauge Systems](#gauge-systems)
-3. [Mathematics](#mathematics)
-4. [Collections of Lectures](#lectures)
+3. [General Relativity](#gr)
+  1. [Numerical Relativity](#gr-numerical-relativity)
+  2. [Empirical Analysis](#gr-empirical)
+4. [Mathematics](#mathematics)
+5. [Collections of Lectures](#lectures)
 
 <a name="classical-and-analytical-mechanics" />
 # Classical & Analytical Mechanics
@@ -20,10 +23,25 @@
 4. PAM Dirac, "Generalized Hamiltonian dynamics". *Canadian Journal of Mathematics* **2** (1950) 129-148; [Eprint](http://cms.math.ca/cjm/v2/cjm1950v02.0129-0148.pdf)
 5. PAM Dirac, "The Hamiltonian form of field dynamics". *Canadian Journal of Mathematics* **3** (1951) 1-23; [Eprint](http://cms.math.ca/cjm/v3/cjm1951v03.0001-0023.pdf)
 
+<a name="gr" /> 
+# General Relativity
+
+There is *a lot* of references I could put down, so instead I'll just mark up my "to read" list.
+
+<a name="gr-numerical-relativity" />
+## Numerical Relativity
+1. Luis Lehner, "Numerical Relativity: A review". *Class.Quant.Grav.* **18** (2001) R25-R86, [arXiv:gr-qc/0106072](http://arxiv.org/abs/gr-qc/0106072)
+
+<a name="gr-empirical" />
+## Empirical Analysis
+1. Piotr Jaranowski and Andrzej Królak, "Gravitational-Wave Data Analysis. Formalism and Sample Applications: The Gaussian Case". *Living Rev. Relativity* **15** (2012), 4 [eprint](http://relativity.livingreviews.org/Articles/lrr-2012-4/)
+2. Curt Cutler and Kip S. Thorne, "An Overview of Gravitational-Wave Sources". [arXiv:gr-qc/0204090](http://arxiv.org/abs/gr-qc/0204090)
+
 <a name="mathematics">
 # Mathematics
 1. Duokui Yan, Rongchang Liu, Geng-zhe Chang, "A type of multiple integral with loggamma function". [arXiv:1404.5143](http://arxiv.org/abs/1404.5143)
 2. Tanya Khovanova, "Clifford Algebras and Graphs". [arXiv:0810.3322](http://arxiv.org/abs/0810.3322)
+3. Uwe Bäsel, "A remark concerning sinc integrals". [arXiv:1404.5413](http://arxiv.org/abs/1404.5413)
 
 <a name="lectures">
 # Collections of Lectures
