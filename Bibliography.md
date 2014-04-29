@@ -3,45 +3,191 @@
 1. [Classical & Analytical Mechanics](#classical-and-analytical-mechanics)
 2. [Gauge Systems](#gauge-systems)
 3. [General Relativity](#gr)
-  1. [Numerical Relativity](#gr-numerical-relativity)
-  2. [Empirical Analysis](#gr-empirical)
-4. [Mathematics](#mathematics)
-5. [Collections of Lectures](#lectures)
+  1. [Canonical Formalism](#gr-canonical-formalism)
+  2. [Mathematical Relativity](#gr-math-relativity)
+  3. [Numerical Relativity](#gr-numerical-relativity)
+  4. [Empirical Analysis](#gr-empirical)
+4. [Quantum Field Theory](#qft)
+  1. [Schrodinger Picture](#qft-schrodinger)
+5. [Quantization of Gauge Systems](#quantizing-gauge-systems)
+6. [Mathematics](#mathematics)
+7. [Collections of Lectures](#lectures)
 
 <a name="classical-and-analytical-mechanics" />
 # Classical & Analytical Mechanics
-1. Simon J.A. Malham, "An introduction to Lagrangian and Hamiltonian mechanics". [Eprint](http://www.macs.hw.ac.uk/~simonm/mechanics.pdf), 56 pages.
-2. Daniel Arovas, "Lecture Notes on Classical Mechanics". [Eprint](http://www-physics.ucsd.edu/students/courses/fall2010/physics200a/LECTURES/200_COURSE.pdf), 453 pages.
-3. JE Marsden, "Generalized Hamiltonian Mechanics". *Archive for Rational Mechanics and Analysis* **28** no. 5 (1968) 323-361, [eprint](http://authors.library.caltech.edu/19627/1/Ma1968%284%29.pdf).
-4. Gerald Jay Sussman and Jack Wisdom *Structure and Interpretation of Classical Mechanics*. [Eprint](http://mitpress.mit.edu/sites/default/files/titles/content/sicm/book.html)
+1. Simon J.A. Malham, 
+   "An introduction to Lagrangian and Hamiltonian mechanics". 
+   [Eprint](http://www.macs.hw.ac.uk/~simonm/mechanics.pdf), 56 pages.
+2. Daniel Arovas, 
+   "Lecture Notes on Classical Mechanics". 
+   [Eprint](http://www-physics.ucsd.edu/students/courses/fall2010/physics200a/LECTURES/200_COURSE.pdf), 453 pages.
+3. JE Marsden, 
+   "Generalized Hamiltonian Mechanics". 
+   *Archive for Rational Mechanics and Analysis* **28** no. 5 (1968) 323-361,
+   [eprint](http://authors.library.caltech.edu/19627/1/Ma1968%284%29.pdf).
+4. Gerald Jay Sussman and Jack Wisdom 
+   *Structure and Interpretation of Classical Mechanics*. 
+   [Eprint](http://mitpress.mit.edu/sites/default/files/titles/content/sicm/book.html)
 
 <a name="gauge-systems" />
 # Gauge Systems
 1. Henneaux and Teitelboim's *Quantization of Gauge Systems*
-2. Sergei V. Shabanov, "Geometry of the physical phase space in quantum gauge models". [arXiv:hep-th/0002043](http://arxiv.org/abs/hep-th/0002043)
-3. Ingemar Bengtsson, "Constrained Hamiltonian Systems". [Lecture Notes](http://www.fysik.su.se/~ingemar/Nr13.pdf)
-4. PAM Dirac, "Generalized Hamiltonian dynamics". *Canadian Journal of Mathematics* **2** (1950) 129-148; [Eprint](http://cms.math.ca/cjm/v2/cjm1950v02.0129-0148.pdf)
-5. PAM Dirac, "The Hamiltonian form of field dynamics". *Canadian Journal of Mathematics* **3** (1951) 1-23; [Eprint](http://cms.math.ca/cjm/v3/cjm1951v03.0001-0023.pdf)
+2. Sergei V. Shabanov, 
+   "Geometry of the physical phase space in quantum gauge models".
+   Eprint [arXiv:hep-th/0002043](http://arxiv.org/abs/hep-th/0002043)
+3. Ingemar Bengtsson, 
+   "Constrained Hamiltonian Systems".
+   [Lecture Notes](http://www.fysik.su.se/~ingemar/Nr13.pdf)
+4. PAM Dirac, 
+   "Generalized Hamiltonian dynamics". 
+   *Canadian Journal of Mathematics* **2** (1950) 129-148; 
+   [Eprint](http://cms.math.ca/cjm/v2/cjm1950v02.0129-0148.pdf)
+5. PAM Dirac, 
+   "The Hamiltonian form of field dynamics". 
+   *Canadian Journal of Mathematics* **3** (1951) 1-23; 
+   [Eprint](http://cms.math.ca/cjm/v3/cjm1951v03.0001-0023.pdf)
+
+## Reduced Phase Space
+1. J M Pons, D C Salisbury, L C Shepley,
+   "Reduced phase space: quotienting procedure for gauge theories".
+   *J.Phys.A* **32** (1999) 419--430,
+   [arXiv:math-ph/9811029](http://arxiv.org/abs/math-ph/9811029)
+
+## Yang-Mills
+1. M. Laufer, P. Orland "The Metric of Yang-Mills Orbit Space on the Lattice".
+   *Phys. Rev. D* **88** (2013) 065018, 
+   [arXiv:1203.5134](http://arxiv.org/abs/1203.5134)
+2. Andrew Strominger,
+   "Asymptotic Symmetries of Yang-Mills Theory".
+   Eprint [arXiv:1308.0589](http://arxiv.org/abs/1308.0589)
 
 <a name="gr" /> 
 # General Relativity
 
-There is *a lot* of references I could put down, so instead I'll just mark up my "to read" list.
+There is *a lot* of references I could put down, so instead I'll just
+mark up my "to read" list.
+
+<a name="gr-canonical-formalism" />
+## Canonical Formalism
+1. R. Arnowitt, S. Deser, CW Misner,
+   "The Dynamics of General Relativity".
+   Eprint [arXiv:gr-qc/0405109](http://arxiv.org/abs/gr-qc/0405109)
+2. Stephen C. Anco, Roh S. Tung
+   "Properties of the symplectic structure of General Relativity for spatially bounded spacetime regions".
+   *J.Math.Phys.* **43** (2002) 3984--4019,
+   [arXiv:gr-qc/0109014](http://arxiv.org/abs/gr-qc/0109014).
+3. A.M. Frolov, N. Kiriushcheva, S.V. Kuzmin,
+   "On canonical transformations between equivalent Hamiltonian formulations of General Relativity".
+   *Gravitation and Cosmology* **17** no.4 (2011) 314--323,
+   doi:[10.1134/S0202289311040049](http://dx.doi.org/10.1134/S0202289311040049),
+   [arXiv:0809.1198](http://arxiv.org/abs/0809.1198)
+
+<a name="gr-math-relativity" />
+## Mathematical Relativity
+1. Robert Bartnik,
+   "Phase Space for the Einstein Equations".
+   *Communications in Analysis and Geometry* **13** no.5 (2005) 845--885,
+   [arXiv:gr-qc/0402070](http://arxiv.org/abs/gr-qc/0402070)
+2. Stephen McCormick,
+   "The Phase Space for the Einstein-Yang-Mills Equations and the First Law of Black Hole Thermodynamics".
+   [arXiv:1302.1237](http://arxiv.org/abs/1302.1237)
+   NB: generalizes Bartnik's technique (previous entry) to the Einstein-Yang-Mills system.
+
+### Positive Energy Theorem
+1. Piotr T. Chrusciel, Gregory J. Galloway,
+   "A Poor Man's Positive Energy Theorem".
+   *Class.Quant.Grav.* **21** (2004) L59-L63,
+   [arXiv:gr-qc/0402106](http://arxiv.org/abs/gr-qc/0402106)
+2. Sergio Dain,
+   "Positive energy theorems in General Relativity".
+   A chapter in *The Springer Handbook of Spacetime* (eds. A Ashtekar and V Petkov),
+   [arXiv:1302.3405](http://arxiv.org/abs/1302.3405)
+3. James M. Nester, Roh-Suan Tung, Yuan Zhong Zhang 
+   "Ashtekar's New Variables and Positive Energy".
+   *Class.Quant.Grav.* **11** (1994) 757--766,
+   doi:[10.1088/0264-9381/11/3/024](http://dx.doi.org/10.1088/0264-9381/11/3/024),
+   [arXiv:gr-qc/9401004](http://arxiv.org/abs/gr-qc/9401004)
 
 <a name="gr-numerical-relativity" />
 ## Numerical Relativity
-1. Luis Lehner, "Numerical Relativity: A review". *Class.Quant.Grav.* **18** (2001) R25-R86, [arXiv:gr-qc/0106072](http://arxiv.org/abs/gr-qc/0106072)
+1. Luis Lehner, 
+   "Numerical Relativity: A review". 
+   *Class.Quant.Grav.* **18** (2001) R25-R86, 
+   [arXiv:gr-qc/0106072](http://arxiv.org/abs/gr-qc/0106072)
+2. Eric Gourgoulhon,
+   "3+1 Formalism and Bases of Numerical Relativity".
+   [arXiv:gr-qc/0703035](http://arxiv.org/abs/gr-qc/0703035), 220 pages and 25 figures
+3. Hirotada Okawa,
+   "Initial Conditions for Numerical Relativity -- Introduction to numerical methods for solving elliptic PDEs".
+   Eprint [arXiv:1308.3502](http://arxiv.org/abs/1308.3502),
+   40 pages.
 
 <a name="gr-empirical" />
 ## Empirical Analysis
-1. Piotr Jaranowski and Andrzej Królak, "Gravitational-Wave Data Analysis. Formalism and Sample Applications: The Gaussian Case". *Living Rev. Relativity* **15** (2012), 4 [eprint](http://relativity.livingreviews.org/Articles/lrr-2012-4/)
-2. Curt Cutler and Kip S. Thorne, "An Overview of Gravitational-Wave Sources". [arXiv:gr-qc/0204090](http://arxiv.org/abs/gr-qc/0204090)
+1. Piotr Jaranowski and Andrzej Królak, 
+   "Gravitational-Wave Data Analysis. Formalism and Sample Applications: The Gaussian Case". 
+   *Living Rev. Relativity* **15** (2012), 4 
+   [eprint](http://relativity.livingreviews.org/Articles/lrr-2012-4/)
+2. Curt Cutler and Kip S. Thorne, 
+   "An Overview of Gravitational-Wave Sources".
+   Eprint [arXiv:gr-qc/0204090](http://arxiv.org/abs/gr-qc/0204090)
+
+<a name="qft" />
+# Quantum Field Theory
+<a name="qft-schrodinger" /> 
+## Schrodinger Picture
+1.  Sebastian Krug,
+    "The Yang-Mills Vacuum Wave Functional in 2+1 Dimensions".
+    Eprint [arXiv:1404.7005](http://arxiv.org/abs/1404.7005),
+    PhD thesis, 229 pages.
+2. I.V. Kanatchikov, 
+   "Precanonical Quantization and the Schroedinger Wave Functional." 
+   *Phys.Lett. A* **283** (2001) 25--36, 
+   [arXiv:hep-th/0012084](http://arxiv.org/abs/hep-th/0012084)
+3. D.V. Long, G.M. Shore, 
+   "The Schrodinger Wave Functional and Vacuum States in Curved Spacetime." 
+   *Nucl.Phys. B* **530** (1998) 247--278, 
+   [arXiv:hep-th/9605004](http://arxiv.org/abs/hep-th/9605004)
+4. H. Reinhardt, C. Feuchter, 
+   "On the Yang-Mills wave functional in Coulomb gauge." 
+   *Phys.Rev. D* **71** (2005) 105002, 
+   [arXiv:hep-th/0408237](http://arxiv.org/abs/hep-th/0408237)
+5. Brian Hatfield, 
+   *Quantum Field Theory of Point Particles and Strings*. 
+   Addison Wesley Longman, 1992. 
+   See Chapter 10 "Free Fields in the Schrodinger Representation".
+6. D.V.Long, G.M.Shore,
+   "The Schrodinger Wave Functional and Vacuum States in Curved Spacetime".
+   *Nucl.Phys. B* **530** (1998) 247--278,
+   [arXiv:hep-th/9605004](arxiv.org/abs/hep-th/9605004)
+
+<a name="quantizing-gauge-systems" />
+# Quantization of Gauge Systems
+Usually the canonical quantization scheme is avoided, because...well,
+it's a nightmare on a good day. The path integral scheme usually takes
+the BRST approach.
+
+1. Henneaux and Teitelboim's *Quantization of Gauge Systems*
+
+## Geometric Schemes
+Remember geometric quantization weakens the condition that Poisson
+brackets are "quantized" into commutators.
+
+1. M.Nakamura,
+   "Star-product Quantization in Second-class Constraint Systems".
+   Eprint [arXiv:1108.4108](http://arxiv.org/abs/1108.4108)
 
 <a name="mathematics">
 # Mathematics
-1. Duokui Yan, Rongchang Liu, Geng-zhe Chang, "A type of multiple integral with loggamma function". [arXiv:1404.5143](http://arxiv.org/abs/1404.5143)
-2. Tanya Khovanova, "Clifford Algebras and Graphs". [arXiv:0810.3322](http://arxiv.org/abs/0810.3322)
-3. Uwe Bäsel, "A remark concerning sinc integrals". [arXiv:1404.5413](http://arxiv.org/abs/1404.5413)
+1. Duokui Yan, Rongchang Liu, Geng-zhe Chang, 
+   "A type of multiple integral with loggamma function". 
+   Eprint [arXiv:1404.5143](http://arxiv.org/abs/1404.5143)
+2. Tanya Khovanova, 
+   "Clifford Algebras and Graphs".
+   Eprint [arXiv:0810.3322](http://arxiv.org/abs/0810.3322)
+3. Uwe Bäsel, 
+   "A remark concerning sinc integrals".
+   Eprint [arXiv:1404.5413](http://arxiv.org/abs/1404.5413)
 
 <a name="lectures">
 # Collections of Lectures
