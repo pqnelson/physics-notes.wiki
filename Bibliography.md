@@ -189,6 +189,11 @@ brackets are "quantized" into commutators.
    "A remark concerning sinc integrals".
    Eprint [arXiv:1404.5413](http://arxiv.org/abs/1404.5413)
 
+## Classical Analysis
+1. Alexander Plakhov,
+   "Newton's problem of minimal resistance under the single-impact assumption".
+   Eprint [arXiv:1405.0122](http://arxiv.org/abs/1405.0122)
+
 <a name="lectures">
 # Collections of Lectures
 1. Richard Fitzpatrick has many lecture notes assembled on his [page](http://farside.ph.utexas.edu/teaching.html)
