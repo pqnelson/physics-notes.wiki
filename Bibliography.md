@@ -108,6 +108,11 @@ mark up my "to read" list.
    doi:[10.1088/0264-9381/11/3/024](http://dx.doi.org/10.1088/0264-9381/11/3/024),
    [arXiv:gr-qc/9401004](http://arxiv.org/abs/gr-qc/9401004)
 
+### Energy Conditions
+1. Erik Curiel,
+   "A Primer on Energy Conditions".
+   Eprint [arXiv:1405.0403](http://arxiv.org/abs/1405.0403)
+
 <a name="gr-numerical-relativity" />
 ## Numerical Relativity
 1. Luis Lehner, 
