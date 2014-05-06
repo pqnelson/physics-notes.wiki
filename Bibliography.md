@@ -85,6 +85,21 @@ mark up my "to read" list.
    doi:[10.1134/S0202289311040049](http://dx.doi.org/10.1134/S0202289311040049),
    [arXiv:0809.1198](http://arxiv.org/abs/0809.1198)
 
+### Mass and Angular Momentum
+1. Leo Brewin,
+   "A simple expression for the ADM mass".
+   *Gen.Rel.Grav.* **39** (2007) 521-528,
+   [arXiv:gr-qc/0609079](http://arxiv.org/abs/gr-qc/0609079)
+2. Christopher Nerz,
+   "Time evolution of ADM and CMC center of mass in general relativity".
+   Eprint [arXiv:1312.6274](http://arxiv.org/abs/1312.6274)
+3. Levi Lopes de Lima, Frederico Girão,
+   "The ADM mass of asymptotically flat hypersurfaces".
+   Eprint [arXiv:1108.5474](http://arxiv.org/abs/1108.5474), 20 pages.
+4. J.L. Jaramillo, E. Gourgoulhon,
+   "Mass and Angular Momentum in General Relativity".
+   Eprint [arXiv:1001.5429](http://arxiv.org/abs/1001.5429), 41 pages.
+
 <a name="gr-math-relativity" />
 ## Mathematical Relativity
 1. Robert Bartnik,
@@ -178,6 +193,17 @@ mark up my "to read" list.
    *Nucl.Phys. B* **530** (1998) 247--278,
    [arXiv:hep-th/9605004](arxiv.org/abs/hep-th/9605004)
 
+<a name="qft-in-curved-spacetime" />
+## Quantum Fields in Curved Spacetime
+1. Christopher J. Fewster,
+   "Lectures on quantum field theory in curved spacetime".
+   Lecture note no. 30 (2008) 62 pages, [eprint](http://www.science.unitn.it/~moretti/Fewsternotes.pdf)
+2. Thomas-Paul Hack,
+   "On the Backreaction of Scalar and Spinor Quantum Fields in Curved Spacetimes - From the Basic Foundations to Cosmological Applications".
+   PhD Thesis, 262 pages, [arXiv:1008.1776](http://arxiv.org/abs/arXiv:1008.1776).
+3. RM Wald,
+   *Quantum field theory in curved spacetime and black hole thermodynamics*
+
 <a name="quantizing-gauge-systems" />
 # Quantization of Gauge Systems
 Usually the canonical quantization scheme is avoided, because...well,
@@ -210,6 +236,14 @@ brackets are "quantized" into commutators.
 1. Alexander Plakhov,
    "Newton's problem of minimal resistance under the single-impact assumption".
    Eprint [arXiv:1405.0122](http://arxiv.org/abs/1405.0122)
+
+## Differential Geometry
+1. Andreas Kriegl, Peter W. Michor, Armin Rainer,
+   "An exotic zoo of diffeomorphism groups on **R**<sup>n</sup>".
+   Eprint [arXiv:1404.7033](http://arxiv.org/abs/1404.7033)
+2. Arthur Besse,
+   *Einstein Manifolds*.
+   Springer-Verlag, 1987.
 
 <a name="lectures">
 # Collections of Lectures
