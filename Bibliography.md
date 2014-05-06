@@ -5,6 +5,9 @@
 3. [General Relativity](#gr)
   1. [Canonical Formalism](#gr-canonical-formalism)
   2. [Mathematical Relativity](#gr-math-relativity)
+    1. [Positive Mass Theorem](#gr-positive-mass-thm)
+    2. [Positive Energy Theorem](#gr-positive-energy-thm)
+    3. [Energy Conditions](#gr-energy-conditions)
   3. [Numerical Relativity](#gr-numerical-relativity)
   4. [Empirical Analysis](#gr-empirical)
 4. [Quantum Field Theory](#qft)
@@ -93,6 +96,14 @@ mark up my "to read" list.
    [arXiv:1302.1237](http://arxiv.org/abs/1302.1237)
    NB: generalizes Bartnik's technique (previous entry) to the Einstein-Yang-Mills system.
 
+<a name="gr-positive-mass-thm" /> 
+### Positive Mass Theorem
+1. Piotr T. Chruściel, Tim-Torben Paetz,
+   "The mass of light-cones".
+   *Classical and Quantum Gravity* **31** no.10 (2014) 102001,
+   [arXiv:1401.3789](http://arxiv.org/abs/1401.3789)
+
+<a name="gr-positive-energy-thm" />
 ### Positive Energy Theorem
 1. Piotr T. Chrusciel, Gregory J. Galloway,
    "A Poor Man's Positive Energy Theorem".
@@ -108,6 +119,7 @@ mark up my "to read" list.
    doi:[10.1088/0264-9381/11/3/024](http://dx.doi.org/10.1088/0264-9381/11/3/024),
    [arXiv:gr-qc/9401004](http://arxiv.org/abs/gr-qc/9401004)
 
+<a name="gr-energy-conditions" />
 ### Energy Conditions
 1. Erik Curiel,
    "A Primer on Energy Conditions".
