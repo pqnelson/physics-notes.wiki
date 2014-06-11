@@ -32,6 +32,10 @@
    *Structure and Interpretation of Classical Mechanics*. 
    [Eprint](http://mitpress.mit.edu/sites/default/files/titles/content/sicm/book.html)
 
+## Newtonian Mechanics
+1. David Morin's book, I highly don't recommend it --- but I was forced to obtain a copy for a course.
+2. Peter Lynch, "The Not-so-simple Pendulum: Balancing a Pencil on its Point". Eprint [arXiv:1406.1125](http://arxiv.org/abs/1406.1125) discusses how badly Morin botched his explanations of classical behaviour, demonstrating further Morin doesn't understand the classical limit of quantum systems. (C.f., Morin's exercise 3.13, he remarks "This smallness of this answer is quite amazing. It is remarkable that a quantum effect on a macroscopic object can produce an everyday value for a time scale.")
+
 <a name="gauge-systems" />
 # Gauge Systems
 1. Henneaux and Teitelboim's *Quantization of Gauge Systems*
