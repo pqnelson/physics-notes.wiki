@@ -10,10 +10,12 @@
     3. [Energy Conditions](#gr-energy-conditions)
   3. [Numerical Relativity](#gr-numerical-relativity)
   4. [Empirical Analysis](#gr-empirical)
-4. [Quantum Field Theory](#qft)
+4. [Quantum Mechanics](#q-mech)
+  1. [S-Matrix Stuff](#s-matrix)
+5. [Quantum Field Theory](#qft)
   1. [Schrodinger Picture](#qft-schrodinger)
-5. [Quantization of Gauge Systems](#quantizing-gauge-systems)
-6. [Mathematics](#mathematics)
+6. [Quantization of Gauge Systems](#quantizing-gauge-systems)
+7. [Mathematics](#mathematics)
 7. [Collections of Lectures](#lectures)
 
 <a name="classical-and-analytical-mechanics" />
@@ -168,6 +170,17 @@ mark up my "to read" list.
    "An Overview of Gravitational-Wave Sources".
    Eprint [arXiv:gr-qc/0204090](http://arxiv.org/abs/gr-qc/0204090)
 
+<a name="q-mech" />
+# Quantum Mechanics
+<a name="s-matrix" /> 
+## S-Matrix Stuff
+1. Yogesh Dandekar, Mangesh Mandlik, Shiraz Minwalla, 
+   "Poles in the S-Matrix of Relativistic Chern-Simons Matter theories from Quantum Mechanics".
+   Eprint [arXiv:1407.1322](http://arxiv.org/abs/1407.1322) [hep-th]
+2. Alan R. White,
+   "The Past and Future of S-Matrix Theory".
+   Eprint [arXiv:hep-ph/0002303](http://arxiv.org/abs/hep-ph/0002303), 43 pages
+
 <a name="qft" />
 # Quantum Field Theory
 <a name="qft-schrodinger" /> 
@@ -215,6 +228,12 @@ it's a nightmare on a good day. The path integral scheme usually takes
 the BRST approach.
 
 1. Henneaux and Teitelboim's *Quantization of Gauge Systems*
+
+## Constraint Algebra
+
+1. Waldemar Schulgin, Jan Troost,
+   "The Algebra of Diffeomorphisms from the World Sheet".
+   Eprint [arXiv:1407.1385](http://arxiv.org/abs/1407.1385) [hep-th]
 
 ## Geometric Schemes
 Remember geometric quantization weakens the condition that Poisson
