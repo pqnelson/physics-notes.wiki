@@ -3,13 +3,14 @@
 1. [Classical & Analytical Mechanics](#classical-and-analytical-mechanics)
 2. [Gauge Systems](#gauge-systems)
 3. [General Relativity](#gr)
-  1. [Canonical Formalism](#gr-canonical-formalism)
-  2. [Mathematical Relativity](#gr-math-relativity)
+  1. [Newton-Cartan Formalism](#gr-newton-cartan)
+  2. [Canonical Formalism](#gr-canonical-formalism)
+  3. [Mathematical Relativity](#gr-math-relativity)
     1. [Positive Mass Theorem](#gr-positive-mass-thm)
     2. [Positive Energy Theorem](#gr-positive-energy-thm)
     3. [Energy Conditions](#gr-energy-conditions)
-  3. [Numerical Relativity](#gr-numerical-relativity)
-  4. [Empirical Analysis](#gr-empirical)
+  4. [Numerical Relativity](#gr-numerical-relativity)
+  5. [Empirical Analysis](#gr-empirical)
 4. [Quantum Mechanics](#q-mech)
   1. [S-Matrix Stuff](#s-matrix)
 5. [Quantum Field Theory](#qft)
@@ -75,6 +76,18 @@
 
 There is *a lot* of references I could put down, so instead I'll just
 mark up my "to read" list.
+
+<a name="gr-newton-cartan" />
+## Newton-Cartan Formalism
+
+1. Roel Andringa, Eric Bergshoeff, Sudhakar Panda, M. de Roo,
+   "Newtonian Gravity and the Bargmann Algebra".
+   *Class.Quant.Grav.* **28** (2011) 105011,
+   [arXiv:1011.1145](http://arxiv.org/abs/1011.1145)
+2. Joy Christian,
+   "Exactly Soluble Sector of Quantum Gravity".
+   *Phys.Rev.D* **56** (1997) 4844-4877,
+   [arXiv:gr-qc/9701013](http://arxiv.org/abs/gr-qc/9701013)
 
 <a name="gr-canonical-formalism" />
 ## Canonical Formalism
