@@ -15,6 +15,7 @@
   1. [S-Matrix Stuff](#s-matrix)
 5. [Quantum Field Theory](#qft)
   1. [Schrodinger Picture](#qft-schrodinger)
+  2. [Quantum Fields in Curved Spacetime](#qft-in-curved-spacetime)
 6. [Quantization of Gauge Systems](#quantizing-gauge-systems)
 7. [Mathematics](#mathematics)
 7. [Collections of Lectures](#lectures)
@@ -233,6 +234,9 @@ mark up my "to read" list.
    PhD Thesis, 262 pages, [arXiv:1008.1776](http://arxiv.org/abs/arXiv:1008.1776).
 3. RM Wald,
    *Quantum field theory in curved spacetime and black hole thermodynamics*
+4. Marcos Brum,
+   "Explicit construction of Hadamard states for Quantum Field Theory in curved spacetimes".
+   PhD thesis, 129+xvi pages, Eprint [arXiv:1407.3612](http://arxiv.org/abs/1407.3612) [gr-qc]
 
 <a name="quantizing-gauge-systems" />
 # Quantization of Gauge Systems
@@ -280,6 +284,22 @@ brackets are "quantized" into commutators.
 2. Arthur Besse,
    *Einstein Manifolds*.
    Springer-Verlag, 1987.
+
+## Lie Groups
+1. Jan Milan Eyni,
+   "The Frobenius theorem for Banach distributions on infinite-dimensional manifolds and applications in infinite-dimensional Lie theory".
+   Eprint [arXiv:1407.3166](http://arxiv.org/abs/1407.3166) [math.GR]
+2. Karl-Hermann Neeb,
+   "Semibounded representations and invariant cones in infinite dimensional Lie algebras".
+   Eprint [arXiv:0911.4412](http://arxiv.org/abs/0911.4412)
+3. Yuri Neretin,
+   "Structures of boson and fermion Fock spaces in the space of symmetric functions".
+   *Acta Applicandae Mathematica* **81** no.1 (2004) e233-268,
+   Eprint [arXiv:math-ph/0306077](http://arxiv.org/abs/math-ph/0306077)
+4. Yuri Neretin,
+   "A remark on representations of infinite symmetric groups".
+   *J. Math. Sci.* **190** (2013) 464--467,
+   Eprint [arXiv:1204.4198](http://arxiv.org/abs/1204.4198)
 
 <a name="lectures">
 # Collections of Lectures
