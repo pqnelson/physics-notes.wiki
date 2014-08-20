@@ -2,6 +2,9 @@
 
 1. [Classical & Analytical Mechanics](#classical-and-analytical-mechanics)
 2. [Gauge Systems](#gauge-systems)
+  1. [Reduced Phase Space](#gauge-systems-reduced-phase-space)
+  2. [Yang-Mills](#gauge-systems-yang-mills)
+  3. [Chern-Simons](#gauge-systems-chern-simons)
 3. [General Relativity](#gr)
   1. [Newton-Cartan Formalism](#gr-newton-cartan)
   2. [Canonical Formalism](#gr-canonical-formalism)
@@ -16,6 +19,8 @@
 5. [Quantum Field Theory](#qft)
   1. [Schrodinger Picture](#qft-schrodinger)
   2. [Quantum Fields in Curved Spacetime](#qft-in-curved-spacetime)
+  3. [Renormalization](#qft-renormalization)
+    1. [Asymptotic Safety](#qft-renormalization-asymptotic-safety)
 6. [Quantization of Gauge Systems](#quantizing-gauge-systems)
 7. [Mathematics](#mathematics)
 7. [Collections of Lectures](#lectures)
@@ -58,12 +63,14 @@
    *Canadian Journal of Mathematics* **3** (1951) 1-23; 
    [Eprint](http://cms.math.ca/cjm/v3/cjm1951v03.0001-0023.pdf)
 
+<a name="gauge-systems-reduced-phase-space" /> 
 ## Reduced Phase Space
 1. J M Pons, D C Salisbury, L C Shepley,
    "Reduced phase space: quotienting procedure for gauge theories".
    *J.Phys.A* **32** (1999) 419--430,
    [arXiv:math-ph/9811029](http://arxiv.org/abs/math-ph/9811029)
 
+<a name="gauge-systems-yang-mills" />
 ## Yang-Mills
 1. M. Laufer, P. Orland "The Metric of Yang-Mills Orbit Space on the Lattice".
    *Phys. Rev. D* **88** (2013) 065018, 
@@ -71,6 +78,12 @@
 2. Andrew Strominger,
    "Asymptotic Symmetries of Yang-Mills Theory".
    Eprint [arXiv:1308.0589](http://arxiv.org/abs/1308.0589)
+
+<a name="gauge-systems-chern-simons" />
+## Chern-Simons
+1. Térence Delsate, David Hilditch, Helvi Witek,
+   "The Initial Value Formulation of Dynamical Chern-Simons Gravity".
+   Eprint [arXiv:1407.6727](http://arxiv.org/abs/1407.6727)
 
 <a name="gr" /> 
 # General Relativity
@@ -237,6 +250,29 @@ mark up my "to read" list.
 4. Marcos Brum,
    "Explicit construction of Hadamard states for Quantum Field Theory in curved spacetimes".
    PhD thesis, 129+xvi pages, Eprint [arXiv:1407.3612](http://arxiv.org/abs/1407.3612) [gr-qc]
+
+<a name="qft-renormalization" /> 
+## Renormalization
+
+<a name="qft-renormalization-asymptotic-safety" />
+### Asymptotic Safety
+1. R. Percacci,
+   "Asymptotic Safety".
+   In *Approaches to Quantum Gravity: Towards a New Understanding of Space, Time and Matter*, ed. D. Oriti, Cambridge University Press.
+   Eprint [arXiv:0709.3851](http://arxiv.org/abs/0709.3851)
+2. R. Percacci,
+   "A short introduction to asymptotic safety".
+   Eprint [arXiv:1110.6389](http://arxiv.org/abs/1110.6389), 18 pages.
+3. Sandor Nagy,
+   "Lectures on renormalization and asymptotic safety".
+   *Annals of Physics* **350** (2014), pp. 310-346.
+   Eprint [arXiv:1211.4151](http://arxiv.org/abs/1211.4151)
+   DOI:[10.1016/j.aop.2014.07.027](http://dx.doi.org/10.1016/j.aop.2014.07.027)
+4. Jens Braun, Holger Gies, Daniel D. Scherer,
+   "Asymptotic safety: a simple example".
+   *Phys.Rev.D* **83** (2011) 085012.
+   Eprint [arXiv:1011.1456](http://arxiv.org/abs/1011.1456)
+   DOI:[10.1103/PhysRevD.83.085012](http://dx.doi.org/10.1103/PhysRevD.83.085012)
 
 <a name="quantizing-gauge-systems" />
 # Quantization of Gauge Systems
