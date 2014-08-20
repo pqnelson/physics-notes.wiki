@@ -20,7 +20,8 @@
   1. [Schrodinger Picture](#qft-schrodinger)
   2. [Quantum Fields in Curved Spacetime](#qft-in-curved-spacetime)
   3. [Renormalization](#qft-renormalization)
-    1. [Asymptotic Safety](#qft-renormalization-asymptotic-safety)
+    1. [Renormalization Group](#qft-renormalization-group)
+    2. [Asymptotic Safety](#qft-renormalization-asymptotic-safety)
 6. [Quantization of Gauge Systems](#quantizing-gauge-systems)
 7. [Mathematics](#mathematics)
 7. [Collections of Lectures](#lectures)
@@ -253,6 +254,19 @@ mark up my "to read" list.
 
 <a name="qft-renormalization" /> 
 ## Renormalization
+
+<a name="qft-renormalization-group" /> 
+### Renormalization Group
+1. Janos Polonyi,
+   "Lectures on the functional renormalization group method".
+   *Central Eur.J.Phys.* **1** (2003) 1-71.
+   Eprint [arXiv:hep-th/0110026](http://arxiv.org/abs/hep-th/0110026), 47 pages.
+2. Holger Gies,
+   "Introduction to the functional RG and applications to gauge theories".
+   Eprint [arXiv:hep-ph/0611146](http://arxiv.org/abs/hep-ph/0611146), 60 pages.
+3. Bertrand Delamotte,
+   "An Introduction to the Nonperturbative Renormalization Group".
+   Eprint [arXiv:cond-mat/0702365](http://arxiv.org/abs/cond-mat/0702365), 56 pages
 
 <a name="qft-renormalization-asymptotic-safety" />
 ### Asymptotic Safety
