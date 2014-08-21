@@ -6,14 +6,15 @@
   2. [Yang-Mills](#gauge-systems-yang-mills)
   3. [Chern-Simons](#gauge-systems-chern-simons)
 3. [General Relativity](#gr)
-  1. [Newton-Cartan Formalism](#gr-newton-cartan)
-  2. [Canonical Formalism](#gr-canonical-formalism)
-  3. [Mathematical Relativity](#gr-math-relativity)
+  1. [Spin-2 Formalism](#gr-spin-2-formalism)
+  2. [Newton-Cartan Formalism](#gr-newton-cartan)
+  3. [Canonical Formalism](#gr-canonical-formalism)
+  4. [Mathematical Relativity](#gr-math-relativity)
     1. [Positive Mass Theorem](#gr-positive-mass-thm)
     2. [Positive Energy Theorem](#gr-positive-energy-thm)
     3. [Energy Conditions](#gr-energy-conditions)
-  4. [Numerical Relativity](#gr-numerical-relativity)
-  5. [Empirical Analysis](#gr-empirical)
+  5. [Numerical Relativity](#gr-numerical-relativity)
+  6. [Empirical Analysis](#gr-empirical)
 4. [Quantum Mechanics](#q-mech)
   1. [S-Matrix Stuff](#s-matrix)
 5. [Quantum Field Theory](#qft)
@@ -91,6 +92,23 @@
 
 There is *a lot* of references I could put down, so instead I'll just
 mark up my "to read" list.
+
+<a name="gr-spin-2-formalism" />
+## Spin-2 Formalism
+1. Jessica Frank, Michael Rauch, Dieter Zeppenfeld,
+   "Spin-2 Resonances in Vector-Boson-Fusion Processes at NLO QCD".
+   *Phys. Rev. D* **87** (2013) 055020 (2013).
+   Eprint [arXiv:1211.3658](http://arxiv.org/abs/1211.3658)
+   DOI:[10.1103/PhysRevD.87.055020](http://dx.doi.org/10.1103/PhysRevD.87.055020)
+2. Yurij V. Baryshev,
+   "Field Theory of Gravitation: Desire and Reality".
+   *Gravitation* **2** (1996) 69-81.
+   Eprint [arXiv:gr-qc/9912003](http://arxiv.org/abs/gr-qc/9912003), 17 pages
+3. T. Padmanabhan,
+   "From Gravitons to Gravity: Myths and Reality".
+   *Int.J.Mod.Phys.D* **17** (2008) 367-398.
+   Eprint [arXiv:gr-qc/0409089](http://arxiv.org/abs/gr-qc/0409089).
+   DOI:[10.1142/S0218271808012085](http://dx.doi.org/10.1142/S0218271808012085).
 
 <a name="gr-newton-cartan" />
 ## Newton-Cartan Formalism
@@ -173,6 +191,18 @@ mark up my "to read" list.
 1. Erik Curiel,
    "A Primer on Energy Conditions".
    Eprint [arXiv:1405.0403](http://arxiv.org/abs/1405.0403)
+2. T. Roman,
+   "Quantum stress-energy tensors and the weak energy condition".
+   *Phys.Rev. D* **33** (1986) 3526 
+   DOI:[10.1103/PhysRevD.33.3526](http://journals.aps.org/prd/abstract/10.1103/PhysRevD.33.3526)
+3. C.J. Fewster, T.A. Roman,
+   "Null energy conditions in quantum field theory".
+   *Phys.Rev. D* **67* (2003) 044003.
+   Eprint [arXiv:gr-qc/0209036](http://arxiv.org/abs/gr-qc/0209036).
+   DOI:[10.1103/PhysRevD.67.044003](http://dx.doi.org/10.1103/PhysRevD.67.044003)
+4. Christopher J Fewster,
+   "Energy Inequalities in Quantum Field Theory".
+   Eprint [arXiv:math-ph/0501073](http://arxiv.org/abs/math-ph/0501073)
 
 <a name="gr-numerical-relativity" />
 ## Numerical Relativity
@@ -211,6 +241,17 @@ mark up my "to read" list.
 
 <a name="qft" />
 # Quantum Field Theory
+
+1. Peter Arnold, Paul Romatschke, Wilke van der Schee,
+   "Absence of a local rest frame in far from equilibrium quantum matter".
+   Eprint [arXiv:1408.2518](http://arxiv.org/abs/1408.2518), 5 pages.
+2. Qingchun Ji, Ke Zhu,
+   "Solvability of the Dirac equation".
+   Eprint [arXiv:1407.6936](http://arxiv.org/abs/1407.6936)
+3. D.S. Kaparulin, S.L. Lyakhovich, A.A. Sharapov,
+   "Classical and quantum stability of higher-derivative dynamics".
+   Eprint [arXiv:1407.8481](http://arxiv.org/abs/1407.8481), 39 pages.
+
 <a name="qft-schrodinger" /> 
 ## Schrodinger Picture
 1.  Sebastian Krug,
@@ -287,6 +328,9 @@ mark up my "to read" list.
    *Phys.Rev.D* **83** (2011) 085012.
    Eprint [arXiv:1011.1456](http://arxiv.org/abs/1011.1456)
    DOI:[10.1103/PhysRevD.83.085012](http://dx.doi.org/10.1103/PhysRevD.83.085012)
+5. J. Kovacs, S. Nagy, K. Sailer,
+   "Asymptotic safety in the sine-Gordon model".
+   Eprint [arXiv:1408.2680](http://arxiv.org/abs/1408.2680), 8 pages.
 
 <a name="quantizing-gauge-systems" />
 # Quantization of Gauge Systems
@@ -334,6 +378,9 @@ brackets are "quantized" into commutators.
 2. Arthur Besse,
    *Einstein Manifolds*.
    Springer-Verlag, 1987.
+3. Fernando Galaz-Garcia, Luis Guijarro,
+   "Every point in a Riemmanian manifold is critical".
+   Eprint [arXiv:1408.4777](http://arxiv.org/abs/1408.4777), 7 pages.
 
 ## Lie Groups
 1. Jan Milan Eyni,
@@ -350,6 +397,14 @@ brackets are "quantized" into commutators.
    "A remark on representations of infinite symmetric groups".
    *J. Math. Sci.* **190** (2013) 464--467,
    Eprint [arXiv:1204.4198](http://arxiv.org/abs/1204.4198)
+
+## Infinite-Dimensional Integrals
+1. Iztok Banic,
+   "Integrations on rings".
+   Eprint [arXiv:1406.3061](http://arxiv.org/abs/1406.3061), 15 pages.
+2. Irving Segal,
+   "Algebraic integration theory".
+    *Bull. Amer. Math. Soc.* **71** No. 3 (1965), 419-489. [Eprint](http://projecteuclid.org/euclid.bams/1183526903)
 
 <a name="lectures">
 # Collections of Lectures
