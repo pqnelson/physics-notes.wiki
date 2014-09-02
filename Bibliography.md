@@ -15,6 +15,7 @@
     3. [Energy Conditions](#gr-energy-conditions)
   5. [Numerical Relativity](#gr-numerical-relativity)
   6. [Empirical Analysis](#gr-empirical)
+  7. [Alternatives](#gr-alt)
 4. [Quantum Mechanics](#q-mech)
   1. [S-Matrix Stuff](#s-matrix)
 5. [Quantum Field Theory](#qft)
@@ -136,6 +137,9 @@ mark up my "to read" list.
    *Gravitation and Cosmology* **17** no.4 (2011) 314--323,
    doi:[10.1134/S0202289311040049](http://dx.doi.org/10.1134/S0202289311040049),
    [arXiv:0809.1198](http://arxiv.org/abs/0809.1198)
+4. Qing Han, Marcus Khuri
+   "The Conformal Flow of Metrics and the General Penrose Inequality".
+   Eprint [arXiv:1409.0067](http://arxiv.org/abs/1409.0067), 13 pp.
 
 ### Mass and Angular Momentum
 1. Leo Brewin,
@@ -217,6 +221,10 @@ mark up my "to read" list.
    "Initial Conditions for Numerical Relativity -- Introduction to numerical methods for solving elliptic PDEs".
    Eprint [arXiv:1308.3502](http://arxiv.org/abs/1308.3502),
    40 pages.
+4. Vitor Cardoso, Leonardo Gualtieri, Carlos Herdeiro, Ulrich Sperhake,
+   "Exploring New Physics Frontiers Through Numerical Relativity".
+   *Living Reviews in Relativity*.
+   Eprint [arXiv:1409.0014](http://arxiv.org/abs/1409.0014), 154 pages.
 
 <a name="gr-empirical" />
 ## Empirical Analysis
@@ -227,6 +235,12 @@ mark up my "to read" list.
 2. Curt Cutler and Kip S. Thorne, 
    "An Overview of Gravitational-Wave Sources".
    Eprint [arXiv:gr-qc/0204090](http://arxiv.org/abs/gr-qc/0204090)
+
+<a name="gr-alt" />
+## Alternatives
+1. Flavio Mercat,
+   "A Shape Dynamics Tutorial".
+   Eprint [arXiv:1409.0105](http://arxiv.org/abs/1409.0105), 71pp.
 
 <a name="q-mech" />
 # Quantum Mechanics
@@ -404,7 +418,8 @@ brackets are "quantized" into commutators.
    Eprint [arXiv:1406.3061](http://arxiv.org/abs/1406.3061), 15 pages.
 2. Irving Segal,
    "Algebraic integration theory".
-    *Bull. Amer. Math. Soc.* **71** No. 3 (1965), 419-489. [Eprint](http://projecteuclid.org/euclid.bams/1183526903)
+    *Bull. Amer. Math. Soc.* **71** No. 3 (1965), 419-489.
+    [Eprint](http://projecteuclid.org/euclid.bams/1183526903)
 
 <a name="lectures">
 # Collections of Lectures
