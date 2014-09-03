@@ -65,6 +65,9 @@
    "The Hamiltonian form of field dynamics". 
    *Canadian Journal of Mathematics* **3** (1951) 1-23; 
    [Eprint](http://cms.math.ca/cjm/v3/cjm1951v03.0001-0023.pdf)
+6. R. Jackiw,
+   "Non-Yang--Mills Gauge Theories".
+   Eprint [arXiv:hep-th/9705028](http://arxiv.org/abs/hep-th/9705028).
 
 <a name="gauge-systems-reduced-phase-space" /> 
 ## Reduced Phase Space
@@ -87,6 +90,26 @@
 1. Térence Delsate, David Hilditch, Helvi Witek,
    "The Initial Value Formulation of Dynamical Chern-Simons Gravity".
    Eprint [arXiv:1407.6727](http://arxiv.org/abs/1407.6727)
+2. R. Jackiw, S.-Y. Pi,
+   "Chern-Simons Modification of General Relativity".
+   *Phys.Rev. D* **68** (2003) 104012.
+   Eprint [arXiv:gr-qc/0308071](http://arxiv.org/abs/gr-qc/0308071)
+   DOI:[10.1103/PhysRevD.68.104012](http://dx.doi.org/10.1103/PhysRevD.68.104012)
+3. Gerald V. Dunne,
+   "Self-Dual Chern-Simons Theories".
+   Eprint [arXiv:hep-th/9410065](http://arxiv.org/abs/hep-th/9410065)
+4. Gerald V. Dunne,
+   "Aspects of Chern-Simons Theory".
+   Les Houches Lectures 1998, eprint [arXiv:hep-th/9902115](http://arxiv.org/abs/hep-th/9902115).
+5. Jorge Zanelli,
+   "Chern-Simons Forms in Gravitation Theories".
+   *Class. & Quantum Grav.* **29** (2012) 133001.
+   Eprint [arXiv:1208.3353](http://arxiv.org/abs/1208.3353).
+6. J. M. F. Labastida,
+   "Chern-Simons Gauge Theory: Ten Years After".
+   *AIP Conf. Proc.* **484**, 1 (1999).
+   Eprint [arXiv:hep-th/9905057](http://arxiv.org/abs/hep-th/9905057),
+   DOI:[10.1063/1.59663](http://dx.doi.org/10.1063/1.59663)
 
 <a name="gr" /> 
 # General Relativity
