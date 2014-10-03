@@ -315,6 +315,10 @@ mark up my "to read" list.
    "The Schrodinger Wave Functional and Vacuum States in Curved Spacetime".
    *Nucl.Phys. B* **530** (1998) 247--278,
    [arXiv:hep-th/9605004](arxiv.org/abs/hep-th/9605004)
+7. George Tiktopoulos,
+   "Variational Wave Functionals in Quantum Field Theory".
+   *Phys.Rev. D* **57** (1998) 6429-6440.
+   Eprint [arXiv:hep-th/9705230](http://arxiv.org/abs/hep-th/9705230). Discusses the Rayleigh-Schrodinger approximation.
 
 <a name="qft-in-curved-spacetime" />
 ## Quantum Fields in Curved Spacetime
@@ -360,14 +364,23 @@ mark up my "to read" list.
    *Annals of Physics* **350** (2014), pp. 310-346.
    Eprint [arXiv:1211.4151](http://arxiv.org/abs/1211.4151)
    DOI:[10.1016/j.aop.2014.07.027](http://dx.doi.org/10.1016/j.aop.2014.07.027)
-4. Jens Braun, Holger Gies, Daniel D. Scherer,
+
+#### Toy Models
+1. Jens Braun, Holger Gies, Daniel D. Scherer,
    "Asymptotic safety: a simple example".
    *Phys.Rev.D* **83** (2011) 085012.
    Eprint [arXiv:1011.1456](http://arxiv.org/abs/1011.1456)
    DOI:[10.1103/PhysRevD.83.085012](http://dx.doi.org/10.1103/PhysRevD.83.085012)
-5. J. Kovacs, S. Nagy, K. Sailer,
+2. J. Kovacs, S. Nagy, K. Sailer,
    "Asymptotic safety in the sine-Gordon model".
    Eprint [arXiv:1408.2680](http://arxiv.org/abs/1408.2680), 8 pages.
+3. Björn H. Wellegehausen, Daniel Körner, Andreas Wipf,
+   "Asymptotic safety on the lattice: The Nonlinear O(N) Sigma Model".
+   Eprint [arXiv:1402.1851](http://arxiv.org/abs/1402.1851), 16 pages.
+4. Daniel F. Litim, Francesco Sannino,
+   "Asymptotic safety guaranteed".
+   Eprint [arXiv:1406.2337](http://arxiv.org/abs/1406.2337), 31 pages.
+5. Alessandro Codello, YouTube lecture ["Introduction to asymptotic safety"](http://youtu.be/ypT9ycj5umE), 1hr14min. Given at CP3 at the University of Southern Denmark, 28 August 2014.
 
 <a name="quantizing-gauge-systems" />
 # Quantization of Gauge Systems
