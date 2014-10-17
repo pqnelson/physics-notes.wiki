@@ -381,6 +381,10 @@ mark up my "to read" list.
    "Asymptotic safety guaranteed".
    Eprint [arXiv:1406.2337](http://arxiv.org/abs/1406.2337), 31 pages.
 5. Alessandro Codello, YouTube lecture ["Introduction to asymptotic safety"](http://youtu.be/ypT9ycj5umE), 1hr14min. Given at CP3 at the University of Southern Denmark, 28 August 2014.
+6. P. Donà, Astrid Eichhorn, Roberto Percacci,
+   "Consistency of matter models with asymptotically safe quantum gravity".
+   Will be in the *Proceedings of Theory Canada 9*, eprint [arXiv:1410.4411](http://arxiv.org/abs/1410.4411).
+   Constrains the possible choices of matter (esp. spin-3/2 particles) assuming gravity is asymptotically safe.
 
 <a name="quantizing-gauge-systems" />
 # Quantization of Gauge Systems
