@@ -364,6 +364,9 @@ mark up my "to read" list.
    *Annals of Physics* **350** (2014), pp. 310-346.
    Eprint [arXiv:1211.4151](http://arxiv.org/abs/1211.4151)
    DOI:[10.1016/j.aop.2014.07.027](http://dx.doi.org/10.1016/j.aop.2014.07.027)
+4. Kevin Falls, Daniel F. Litim, Konstantinos Nikolakopoulos, Christoph Rahmede
+   "Further evidence for asymptotic safety of quantum gravity".
+   Eprint [arXiv:1410.4815](http://arxiv.org/abs/1410.4815)
 
 #### Toy Models
 1. Jens Braun, Holger Gies, Daniel D. Scherer,
