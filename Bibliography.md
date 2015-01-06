@@ -134,6 +134,12 @@ mark up my "to read" list.
    Eprint [arXiv:gr-qc/0409089](http://arxiv.org/abs/gr-qc/0409089).
    DOI:[10.1142/S0218271808012085](http://dx.doi.org/10.1142/S0218271808012085).
 
+<a name="gr-spinors" />
+## Spinors in GR
+1. Jorge G. Cardoso,
+   "The Classical World and Spinor Formalisms of General Relativity".
+   Eprint [arXiv:1004.5150](http://arxiv.org/abs/1004.5150), 77pp.
+
 <a name="gr-newton-cartan" />
 ## Newton-Cartan Formalism
 
@@ -264,6 +270,9 @@ mark up my "to read" list.
 1. Flavio Mercat,
    "A Shape Dynamics Tutorial".
    Eprint [arXiv:1409.0105](http://arxiv.org/abs/1409.0105), 71pp.
+2. Vladimir Dzhunushaliev, Vladimir Folomeev, Burkhard Kleihaus, Jutta Kunz,
+   "Modified gravity from the nonperturbative quantization of a metric".
+   Eprint [arXiv:1501.00886](http://arxiv.org/abs/1501.00886), 7pp.
 
 <a name="q-mech" />
 # Quantum Mechanics
