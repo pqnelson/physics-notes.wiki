@@ -328,6 +328,9 @@ mark up my "to read" list.
    "Variational Wave Functionals in Quantum Field Theory".
    *Phys.Rev. D* **57** (1998) 6429-6440.
    Eprint [arXiv:hep-th/9705230](http://arxiv.org/abs/hep-th/9705230). Discusses the Rayleigh-Schrodinger approximation.
+8. Alejandro Corichi, Jeronimo Cortez, Hernando Quevedo
+   "On the Relation Between Fock and Schroedinger Representations for a Scalar Field".
+   Eprint [arXiv:hep-th/0202070](http://arxiv.org/abs/hep-th/0202070). Corichi appears to have done quite a bit of work related to the functional Schrodinger picture in QFT.
 
 <a name="qft-in-curved-spacetime" />
 ## Quantum Fields in Curved Spacetime
@@ -397,6 +400,9 @@ mark up my "to read" list.
    "Consistency of matter models with asymptotically safe quantum gravity".
    Will be in the *Proceedings of Theory Canada 9*, eprint [arXiv:1410.4411](http://arxiv.org/abs/1410.4411).
    Constrains the possible choices of matter (esp. spin-3/2 particles) assuming gravity is asymptotically safe.
+7. Pietro Donà, Astrid Eichhorn, Roberto Percacci
+   "Matter matters in asymptotically safe quantum gravity".
+   Eprint arXiv:[1311.2898](http://arxiv.org/abs/1311.2898) [hep-th]
 
 <a name="quantizing-gauge-systems" />
 # Quantization of Gauge Systems
