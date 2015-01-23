@@ -379,6 +379,9 @@ mark up my "to read" list.
 4. Kevin Falls, Daniel F. Litim, Konstantinos Nikolakopoulos, Christoph Rahmede
    "Further evidence for asymptotic safety of quantum gravity".
    Eprint [arXiv:1410.4815](http://arxiv.org/abs/1410.4815)
+5. Kevin Falls,
+   "On the renormalisation of Newton's constant".
+   [arXiv:1501.05331](http://arxiv.org/abs/1501.05331), 20 pages.
 
 #### Toy Models
 1. Jens Braun, Holger Gies, Daniel D. Scherer,
