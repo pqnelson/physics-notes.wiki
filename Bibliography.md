@@ -89,7 +89,9 @@
 ## Chern-Simons
 1. Térence Delsate, David Hilditch, Helvi Witek,
    "The Initial Value Formulation of Dynamical Chern-Simons Gravity".
+   *Phys. Rev. D* **91** (2015) 024027.
    Eprint [arXiv:1407.6727](http://arxiv.org/abs/1407.6727)
+   DOI:[10.1103/PhysRevD.91.024027](http://dx.doi.org/10.1103/PhysRevD.91.024027)
 2. R. Jackiw, S.-Y. Pi,
    "Chern-Simons Modification of General Relativity".
    *Phys.Rev. D* **68** (2003) 104012.
@@ -169,6 +171,14 @@ mark up my "to read" list.
 4. Qing Han, Marcus Khuri
    "The Conformal Flow of Metrics and the General Penrose Inequality".
    Eprint [arXiv:1409.0067](http://arxiv.org/abs/1409.0067), 13 pp.
+
+### "Util Papers"
+
+Just as lisp has "util functions", helper functions that enable one to write programs, I'll collate some "helper papers".
+
+1. Francesco Bonsante, Andrea Seppi,
+   "On Codazzi tensors on a hyperbolic surface and flat Lorentzian geometry".
+   Eprint [arXiv:1501.04922](http://arxiv.org/abs/1501.04922), 49 pages.
 
 ### Mass and Angular Momentum
 1. Leo Brewin,
