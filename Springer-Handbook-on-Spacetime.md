@@ -28,7 +28,7 @@ Preface (A. Ashtekar, V. Petkov).
 
 15. Spinors. (Robert Geroch)
 16. [The Initial Value Problem in General Relativity](http://arxiv.org/abs/1304.1960) (James Isenberg)
-17. Dynamical and Hamiltonian Formulation of General Relativity. (D Giulini)
+17. [Dynamical and Hamiltonian Formulation of General Relativity](http://arxiv.org/abs/1505.01403) (D Giulini)
 18. [Positive Energy Theorems in General Relativity](http://arxiv.org/abs/1302.3405) (Sergio Dain)
 19. [Conserved Charges in Asymptotically (Locally) AdS Spacetimes](http://arxiv.org/abs/1211.6347)
 20. [Spacetime Singularities](http://arxiv.org/abs/1311.0449) (Pankaj Joshi)
